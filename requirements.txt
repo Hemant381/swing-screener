@@ -5,9 +5,9 @@
 # Streamlit Cloud will install exactly these versions during deployment.
 # Do NOT change versions unless you know what you're doing.
 # =============================================================================
-
+ 
 streamlit==1.35.0
 yfinance==0.2.40
 pandas==2.2.2
-pandas-ta==0.3.14b0
+pandas-ta>=0.3.14b
 numpy==1.26.4
